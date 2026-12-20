@@ -56,7 +56,8 @@ Installing a stable release later replaces the nightly build.
 ## Older builds
 
 Every build stays available on the [releases page](https://github.com/dotnomi/zenolith-nightly/releases).
-Builds are named after their commit, e.g. `nightly-1e373ae`.
+Builds are named after the time (UTC) and the commit they were built from, e.g.
+`nightly-20261220-0228-783ba26`, so the newest one is always at the top.
 
 ## Report a bug
 
